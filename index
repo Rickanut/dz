@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+        <link rel="stylesheet" href="style.css">
+    <!-- Подключаем Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Свои стили можно добавить сюда или в style.css -->
+    <style>
+        .registration-card {
+            border-radius: 1rem; /* чуть сильнее скругление карточки */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        .form-control {
+            border-radius: 0.5rem; /* аккуратное скругление полей */
+        }
+    </style>
+</head>
+<body class="bg-light">
+    <div class="container col-xxl-5 col-xl-3 px-4 py-5"
+
+    <div class="container d-flex justify-content-center py-5">
+        <form class="card registration-card w-100 w-md-50 p-4 shadow-sm">
+            <h3 class="text-center mb-4">Регистрация</h3>
+
+            <div class="mb-3">
+                <label for="email" class="form-label">Адрес электронной почты</label>
+                <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                <div id="emailHelp" class="form-text">Мы никогда не передадим вашу почту никому.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="password" class="form-label">Пароль</label>
+                <input type="password" class="form-control" id="password">
+            </div>
+
+            <div class="mb-3">
+                <label for="confirmPassword" class="form-label">Повторите пароль</label>
+                <input type="password" class="form-control" id="confirmPassword">
+                <div class="form-text text-muted">Напишите пароль, указанный выше.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="username" class="form-label">Имя</label>
+                <input type="text" class="form-control" id="username" aria-describedby="usernameHelpBlock">
+                <div id="usernameHelpBlock" class="form-text"></div>
+            </div>
+
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="agreeCheck">
+                <label class="form-check-label" for="agreeCheck">Я согласен с условиями</label>
+            </div>
+
+            <!-- Кнопка-ссылка: переход на другую страницу -->
+            <a href="http://127.0.0.1:5500/index2.html" class="btn btn-outline-info w-100">Применить</a>
+        </form>
+    </div>
+
+    <!-- Bootstrap JS (не обязателен для формы, но нужен для компонентов) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    </div>
+</body>
+</html>
