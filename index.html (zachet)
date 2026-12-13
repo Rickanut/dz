@@ -318,8 +318,8 @@
                     <button class="toggle-btn" aria-expanded="false">in</button>
                 </div>
                 <div class="card-content">
-                    <h3 class="member-name">John Smith</h3>
-                    <p class="member-role">CEO and Founder</p>
+                    <h3 class="member-name">ㅤㅤJohn Smith</h3>
+                    <p class="member-role">ㅤㅤCEO and Founder</p>
                     <div class="card-separator"></div>
                     <p class="member-bio">
                         ㅤㅤ10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy
@@ -336,8 +336,8 @@
                     <button class="toggle-btn" aria-expanded="false">in</button>
                 </div>
                 <div class="card-content">
-                    <h3 class="member-name">Jane Doe</h3>
-                    <p class="member-role">Director of Operations</p>
+                    <h3 class="member-name">ㅤㅤJane Doe</h3>
+                    <p class="member-role">ㅤㅤDirector of Operations</p>
                     <div class="card-separator"></div>
                     <p class="member-bio">
                         ㅤㅤ7+ years of experience in project management and team leadership. Strong organizational and communication skills
@@ -354,8 +354,8 @@
                     <button class="toggle-btn" aria-expanded="false">in</button>
                 </div>
                 <div class="card-content">
-                    <h3 class="member-name">Michael Brown</h3>
-                    <p class="member-role">Senior SEO Specialist</p>
+                    <h3 class="member-name">ㅤㅤMichael Brown</h3>
+                    <p class="member-role">ㅤㅤSenior SEO Specialist</p>
                     <div class="card-separator"></div>
                     <p class="member-bio">
                         ㅤㅤ5+ years of experience in SEO and content creation. Proficient in keyword research and on-page optimization
@@ -372,8 +372,8 @@
                     <button class="toggle-btn" aria-expanded="false">in</button>
                 </div>
                 <div class="card-content">
-                    <h3 class="member-name">Emily Johnson</h3>
-                    <p class="member-role">PPC Manager</p>
+                    <h3 class="member-name">ㅤㅤEmily Johnson</h3>
+                    <p class="member-role">ㅤㅤPPC Manager</p>
                     <div class="card-separator"></div>
                     <p class="member-bio">
                         ㅤㅤ3+ years of experience in paid search advertising. Skilled in campaign management and performance analysis
@@ -390,8 +390,8 @@
                     <button class="toggle-btn" aria-expanded="false">in</button>
                 </div>
                 <div class="card-content">
-                    <h3 class="member-name">Brian Williams</h3>
-                    <p class="member-role">Social Media Specialist</p>
+                    <h3 class="member-name">ㅤㅤBrian Williams</h3>
+                    <p class="member-role">ㅤㅤSocial Media Specialist</p>
                     <div class="card-separator"></div>
                     <p class="member-bio">
                         ㅤㅤ4+ years of experience in social media marketing. Proficient in creating and scheduling content, analyzing metrics, and building engagement
@@ -408,8 +408,8 @@
                     <button class="toggle-btn" aria-expanded="false">in</button>
                 </div>
                 <div class="card-content">
-                    <h3 class="member-name">Sarah Kim</h3>
-                    <p class="member-role">Content Creator</p>
+                    <h3 class="member-name">ㅤㅤSarah Kim</h3>
+                    <p class="member-role">ㅤㅤContent Creator</p>
                     <div class="card-separator"></div>
                     <p class="member-bio">
                         ㅤㅤ2+ years of experience in writing and editing. Skilled in creating compelling, SEO-optimized content for various industries
